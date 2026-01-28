@@ -1,5 +1,6 @@
 ---
 permalink: plugins/obs
+draft: true
 ---
 Perhaps the most useful for content creators, this links directly to OBS Studio.
 

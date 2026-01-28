@@ -8,3 +8,8 @@ Many modules support presets.
 4. Click one of the red boxed categories and drag the desired preset to the grid like so:
 ![[drag preset.gif]]
 5. Tada! The button is done!
+## Creating by scratch
+1. Select the button you want to use in the black grid. This determines the position.
+2. Click the **Create button** button.
+![[create button button.png]]
+3. Now, add an action by clicking
